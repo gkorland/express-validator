@@ -22,7 +22,7 @@
     "node": ">= 0.8"
   },
   "dependencies": {
-    "validator": "3.5.0"
+    "validator": "13.15.15"
   },
   "devDependencies": {
     "async": "~0.1.22",
